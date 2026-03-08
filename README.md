@@ -1,6 +1,6 @@
 # Hi 👋 I'm Abhiraj Chaskar
 
-🚀 Aspiring Data Analyst | AI & Data Enthusiast  
+🚀 Aspiring Data Analyst | AI & Data Enthusiast
 📊 Passionate about Data Analytics, Machine Learning, and AI Projects  
 
 ---
